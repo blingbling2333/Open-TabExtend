@@ -1,0 +1,21 @@
+{
+  "version": "0.6.10",
+  "archive": "tabnav-v0.6.10.zip",
+  "sha256": "513fdbab2da5c9925c2a2132031453d42fc477eee8f0b42114b11181613ad344",
+  "sourceCommit": "bcb57f77987032bf23000d932bfed1609937a114",
+  "notesSha256": "e0eb2e80a6cda28260c581f910c46d1b0961f153c235e151293a82d9d18be756",
+  "media": [
+    {
+      "name": "v0.6.6-drawer-wave-site-icons.webp",
+      "sha256": "6174f02ffb187ca2228ad51e7afa7e4eaa5c03d5f57342299f9b5429421d54fe"
+    },
+    {
+      "name": "v0.6.7-organizer-active-category.webp",
+      "sha256": "84ff632859ec6c3993975d4fe3bdb490693465e659cf529b2518e451e21882ac"
+    },
+    {
+      "name": "v0.6.10-drawer-proximity-slider.webp",
+      "sha256": "7a7f068423ec3cb7235431bb1bce3c7ad911178707e3a41c0cd2f62491f597a6"
+    }
+  ]
+}
