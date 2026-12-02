@@ -1,0 +1,21 @@
+{
+  "version": "0.6.15",
+  "archive": "tabnav-v0.6.15.zip",
+  "sha256": "d7cdbb5bf6d031bd2e90a50d7bc7ff339497a1293aadd74318e282c61d3296f5",
+  "sourceCommit": "1b1236a7d42e34b83b8a2a26d7296702dcaa4fdb",
+  "notesSha256": "4d140e6369b16e02e01584a423938a6cac2f021302eef5c9740153c501aca8c3",
+  "media": [
+    {
+      "name": "v0.6.11-open-item-indicator.webp",
+      "sha256": "414fe8d90df3dc9a42eeb7a7240c875b359698669057cc4af195e57d27dc7a0f"
+    },
+    {
+      "name": "v0.6.13-popup-editable-title.webp",
+      "sha256": "4159e1e4c75e375b74a190115af255a4761cee13f6b838c6c4a45e8b8c0f8976"
+    },
+    {
+      "name": "v0.6.14-toolbar-open-tabs-entry.webp",
+      "sha256": "b1c0f04e815c3ec14f3dbdb7186b1a25a766c3de8f8d6128f1badf942550ceff"
+    }
+  ]
+}
