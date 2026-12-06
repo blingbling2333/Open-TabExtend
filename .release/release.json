@@ -1,0 +1,17 @@
+{
+  "version": "0.6.20",
+  "archive": "tabnav-v0.6.20.zip",
+  "sha256": "10cf71b258b0ad2d6e025914c59782775a98824f492f2b6aac61edbe6d3cb531",
+  "sourceCommit": "50558e44520a3f8a834a0db5afd68d217922e4d1",
+  "notesSha256": "503ba1b622d3a15b099bf07bb5300a7227d503c72d54f04fbe2e0fcdbb94fc17",
+  "media": [
+    {
+      "name": "v0.6.19-group-header-actions.webp",
+      "sha256": "89d64192308206ac35adc2c2944f72bd745d6b5bd9bec0388283a24956e75cfb"
+    },
+    {
+      "name": "v0.6.20-group-header-fade-scrim.webp",
+      "sha256": "fa3643c2c0e271388d7cd16e296b127b7dc3afb115e378738e96a57ce140480a"
+    }
+  ]
+}
